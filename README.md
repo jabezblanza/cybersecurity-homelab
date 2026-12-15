@@ -31,7 +31,7 @@ The project simulates controlled attacks from Kali Linux against an Ubuntu Serve
 |---|---|---|
 | 01 | Infrastructure & Network Configuration | Completed |
 | 02 | SIEM Setup & Log Collection | Completed |
-| 03 | Network Reconnaissance | Planned |
+| 03 | Network Reconnaissance | Completed |
 | 04 | SSH Attack Simulation | Planned |
 | 05 | Incident Investigation & Response | Planned |
 | 06 | Detection Engineering | Planned |
@@ -41,6 +41,7 @@ The project simulates controlled attacks from Kali Linux against an Ubuntu Serve
 
 - [Day 01 — Infrastructure & Network Configuration](setup/day-01-infrastructure.md)
 - [Day 02 — SIEM Configuration & SSH Monitoring](setup/day-02-siem-monitoring.md)
+- [Day 03 — Network Reconnaissance & Detection Visibility](setup/day-03-network-reconnaissance.md)
   
 ## Disclaimer
 
